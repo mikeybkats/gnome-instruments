@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  background: var(--gi-bg);
+  color: var(--gi-fg);
+  font-family: var(--gi-font-ui);
+}
+
+.sb-show-main.sb-main-padded {
+  padding: 1.5rem;
+}

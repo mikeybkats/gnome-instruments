@@ -1,0 +1,30 @@
+{
+  "name": "gnome-instruments",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Marketing site for Gnome Instruments LLC, built with FAST Element web components and Vite.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build -o dist/storybook",
+    "build:all": "npm run build && npm run build-storybook"
+  },
+  "dependencies": {
+    "@microsoft/fast-element": "^3.0.3"
+  },
+  "devDependencies": {
+    "@storybook/addon-docs": "^10.6.0",
+    "@storybook/html-vite": "^10.6.0",
+    "@types/node": "^22.20.2",
+    "storybook": "^10.6.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

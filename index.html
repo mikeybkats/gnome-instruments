@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gnome Instruments — Šitlu and the Mighty family</title>
+    <meta
+      name="description"
+      content="Gnome Instruments LLC makes Šitlu, a desktop writing workspace for Markdown, and the Mighty family of music tools built on the Mighty Music Core audio engine."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body id="top">
+    <gi-nav brand="Gnome Instruments">
+      <a href="#sitlu">Šitlu</a>
+      <a href="#mighty">Mighty</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <gi-button slot="actions" appearance="primary" href="#contact">Contact us</gi-button>
+    </gi-nav>
+
+    <main>
+      <gi-hero eyebrow="Gnome Instruments LLC" heading="Small tools for writers and musicians.">
+        <p>
+          We build focused, native software: Šitlu, a desktop workspace for
+          writing in Markdown, and the Mighty family of music apps powered by
+          our own low-latency audio engine.
+        </p>
+        <gi-button slot="actions" appearance="primary" size="large" href="#sitlu">Explore Šitlu</gi-button>
+        <gi-button slot="actions" size="large" href="#mighty">Meet the Mighty family</gi-button>
+      </gi-hero>
+
+      <gi-section id="sitlu" eyebrow="Writing software" heading="Šitlu">
+        <p slot="lede">
+          A desktop writing workspace to compose, structure, and assemble
+          Markdown. A command palette, extensions, and a project model built
+          for writers rather than programmers. Runs on macOS, Windows, and
+          Linux.
+        </p>
+        <div class="grid">
+          <gi-card heading="Write the way you think">
+            <svg slot="icon" class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 20h4l10-10-4-4L4 16v4z" />
+              <path d="M12.5 7.5l4 4" />
+            </svg>
+            <p>
+              Visual Markdown editing with no formatting ribbon, or drop into
+              source with optional Vim keybindings and a live preview. Type a
+              backslash for headings, quotes, links, and a table of contents.
+            </p>
+          </gi-card>
+          <gi-card heading="A project is a folder">
+            <svg slot="icon" class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z" />
+            </svg>
+            <p>
+              Your work is plain files on disk. Themes, documents, outlines,
+              and a drag-anywhere noteboard sit on top, and nothing Šitlu
+              writes ever leaves the project folder.
+            </p>
+          </gi-card>
+          <gi-card heading="Journal and assemble">
+            <svg slot="icon" class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="3" width="16" height="18" rx="2" />
+              <path d="M8 8h8M8 12h8M8 16h5" />
+            </svg>
+            <p>
+              Weekly journal templates open with one command. Mark drafts for
+              inclusion and assemble them into a single manuscript when you
+              are ready to share.
+            </p>
+          </gi-card>
+          <gi-card heading="Git built in">
+            <svg slot="icon" class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="6" cy="6" r="2.5" />
+              <circle cx="6" cy="18" r="2.5" />
+              <circle cx="18" cy="9" r="2.5" />
+              <path d="M6 8.5v7M18 11.5c0 3-4 3-6 4.5" />
+            </svg>
+            <p>
+              Save commits. Push is one click, and GitHub sign-in uses the
+              device flow with no secrets in the binary. Autosave and autopush
+              run quietly in the background.
+            </p>
+          </gi-card>
+          <gi-card heading="Extensions, sandboxed">
+            <svg slot="icon" class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" />
+              <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" />
+            </svg>
+            <p>
+              Bundled journal, manuscript, GitHub, and spellcheck extensions
+              share a plugin API. Plugins never reach the host machine, so
+              your files stay yours.
+            </p>
+          </gi-card>
+          <gi-card heading="Keyboard first">
+            <svg slot="icon" class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="6" width="18" height="12" rx="2" />
+              <path d="M7 10h1M11 10h1M15 10h1M7 14h10" />
+            </svg>
+            <p>
+              Numbered regions, Chrome-style tab switching, and a command
+              palette for everything. Reach any part of the app without
+              leaving the keyboard.
+            </p>
+            <gi-badge slot="badges">macOS</gi-badge>
+            <gi-badge slot="badges">Windows</gi-badge>
+            <gi-badge slot="badges">Linux</gi-badge>
+          </gi-card>
+        </div>
+        <p class="muted">
+          Šitlu is Akkadian for “offshoot, sprout,” attested in Babylonian
+          lexical lists from the second and first millennia BCE.
+        </p>
+      </gi-section>
+
+      <gi-section id="mighty" eyebrow="Music software" heading="The Mighty family" tone="tinted">
+        <p slot="lede">
+          A family of music apps that share one engine. Mighty Music Core
+          handles audio scheduling and click-track output in C++, so each app
+          only has to draw its interface. Same code on Android, desktop, and
+          embedded hardware.
+        </p>
+        <div class="grid grid--two">
+          <gi-card heading="Mighty Metronome" elevated>
+            <svg slot="icon" class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 3h6l3 18H6L9 3z" />
+              <path d="M12 8l5-3" />
+              <circle cx="12" cy="8" r="1" />
+            </svg>
+            <p>
+              The first Mighty app: a low-latency Android metronome. Tempo
+              changes are safe while playing, beat callbacks arrive off the
+              audio thread, and built-in kits load real sampled clicks or a
+              clean synthesized tone.
+            </p>
+            <gi-badge slot="badges">Android</gi-badge>
+            <gi-badge slot="badges" appearance="warm">In development</gi-badge>
+          </gi-card>
+          <gi-card heading="Mighty Music Core" elevated>
+            <svg slot="icon" class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="4" width="16" height="16" rx="2" />
+              <path d="M9 4V2M15 4V2M9 22v-2M15 22v-2M4 9H2M4 15H2M22 9h-2M22 15h-2" />
+              <rect x="9" y="9" width="6" height="6" />
+            </svg>
+            <p>
+              The C++ audio engine behind every Mighty app. A tempo engine,
+              scheduler, sampler, and synthesizer with swappable platform
+              drivers: Oboe on Android, miniaudio on desktop, and a host-owned
+              callback for the Daisy Seed.
+            </p>
+            <gi-badge slot="badges" appearance="neutral">C++</gi-badge>
+            <gi-badge slot="badges" appearance="neutral">Android</gi-badge>
+            <gi-badge slot="badges" appearance="neutral">Desktop</gi-badge>
+            <gi-badge slot="badges" appearance="neutral">Embedded</gi-badge>
+          </gi-card>
+        </div>
+        <div class="grid">
+          <gi-card heading="One engine, many hosts">
+            <p>
+              Scheduling, sound, and synthesis are identical across targets.
+              Native UI layers send commands and receive callbacks, and never
+              touch audio internals.
+            </p>
+          </gi-card>
+          <gi-card heading="Built for timing">
+            <p>
+              Beat callbacks fire on the audio thread with no blocking work.
+              Swing, two-beat measures, and per-slot tick sounds are engine
+              features, not app hacks.
+            </p>
+          </gi-card>
+          <gi-card heading="Room to grow">
+            <p>
+              Analysis and composition modules are planned as swappable parts
+              of the same core, so future Mighty apps start with everything
+              the metronome already has.
+            </p>
+          </gi-card>
+        </div>
+      </gi-section>
+
+      <gi-section id="about" eyebrow="About" heading="Who we are">
+        <p slot="lede">
+          Gnome Instruments LLC is a small independent software company. We
+          make tools we use ourselves: a writing workspace that stays out of
+          the way, and music software that keeps time.
+        </p>
+        <div class="grid">
+          <gi-card heading="Native, not wrapped">
+            <p>
+              Šitlu ships as a real desktop app on three platforms. The Mighty
+              engine is plain C++ that runs the same on a phone, a laptop, or a
+              microcontroller.
+            </p>
+          </gi-card>
+          <gi-card heading="Your files, your machine">
+            <p>
+              Projects are folders. Extensions are sandboxed. Nothing phones
+              home unless you sign in to a service you chose.
+            </p>
+          </gi-card>
+          <gi-card heading="Made with care">
+            <p>
+              We would rather ship one thing that works than ten things that
+              almost do.
+            </p>
+          </gi-card>
+        </div>
+      </gi-section>
+
+      <gi-section id="contact" eyebrow="Contact" heading="Say hello" tone="tinted">
+        <p slot="lede">
+          Questions about Šitlu, the Mighty family, or working with us? Send
+          us a note and we will get back to you.
+        </p>
+        <div class="contact">
+          <a class="contact-email" href="mailto:info@gnomeinstruments.com">info@gnomeinstruments.com</a>
+          <gi-button appearance="primary" size="large" href="mailto:info@gnomeinstruments.com">Email us</gi-button>
+        </div>
+      </gi-section>
+    </main>
+
+    <gi-footer company="Gnome Instruments LLC" email="info@gnomeinstruments.com">
+      <a href="#sitlu">Šitlu</a>
+      <a href="#mighty">Mighty</a>
+      <a href="#about">About</a>
+      <a href="storybook/">Storybook</a>
+    </gi-footer>
+  </body>
+</html>

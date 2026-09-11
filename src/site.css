@@ -1,0 +1,68 @@
+/* Page-level styles. Component styles live in each component's
+   *.styles.ts; this file only handles the document itself. */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--gi-bg);
+  color: var(--gi-fg);
+  font-family: var(--gi-font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide undefined custom elements until their definitions load so the
+   page never flashes unstyled slotted content. */
+gi-nav:not(:defined),
+gi-hero:not(:defined),
+gi-section:not(:defined),
+gi-card:not(:defined),
+gi-footer:not(:defined) {
+  visibility: hidden;
+}
+
+.grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+}
+
+.grid--two {
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+}
+
+.contact {
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+}
+
+.contact-email {
+  font-family: var(--gi-font-display);
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: var(--gi-accent);
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.contact-email:hover {
+  text-decoration: underline;
+}
+
+.contact-email:focus-visible {
+  outline: var(--gi-focus-ring);
+  outline-offset: var(--gi-focus-offset);
+}
+
+.muted {
+  color: var(--gi-fg-muted);
+}
+
+.icon {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

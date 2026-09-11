@@ -1,0 +1,54 @@
+/* Design tokens for Gnome Instruments. Every component reads from these
+   custom properties, so the whole site can be re-themed here. */
+:root {
+  color-scheme: light dark;
+
+  --gi-font-ui:
+    "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --gi-font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype",
+    Georgia, serif;
+  --gi-font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --gi-bg: #f7f4ee;
+  --gi-bg-elevated: #fffdf9;
+  --gi-fg: #1e1b16;
+  --gi-fg-muted: #5e574c;
+  --gi-border: #dcd5c8;
+  --gi-accent: #2f6f5e;
+  --gi-accent-strong: #235445;
+  --gi-accent-fg: #ffffff;
+  --gi-accent-soft: #dcebe4;
+  --gi-warm: #c8742b;
+  --gi-warm-soft: #f6e4d3;
+
+  --gi-radius-sm: 6px;
+  --gi-radius-md: 12px;
+  --gi-radius-lg: 20px;
+  --gi-shadow-sm: 0 1px 2px rgba(30, 27, 22, 0.06);
+  --gi-shadow-md: 0 8px 24px rgba(30, 27, 22, 0.08);
+
+  --gi-focus-ring: 2px solid var(--gi-accent);
+  --gi-focus-offset: 2px;
+
+  --gi-content-width: 68rem;
+  --gi-section-gap: clamp(3rem, 8vw, 6rem);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --gi-bg: #17150f;
+    --gi-bg-elevated: #211e17;
+    --gi-fg: #efe9dd;
+    --gi-fg-muted: #a9a193;
+    --gi-border: #3a352b;
+    --gi-accent: #6fb79f;
+    --gi-accent-strong: #8dcbb6;
+    --gi-accent-fg: #0f1e19;
+    --gi-accent-soft: #23352e;
+    --gi-warm: #e59a57;
+    --gi-warm-soft: #3d2a19;
+    --gi-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --gi-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  }
+}
