@@ -1,7 +1,8 @@
 # Gnome Instruments
 
 Marketing site for Gnome Instruments LLC: **Šitlu**, a desktop Markdown writing
-workspace, and the **Mighty** family of music apps built on Mighty Music Core.
+workspace; the **Mighty** family of music apps built on Mighty Music Core; and
+**Rosetta Code**, a guided tour for reviewing git diffs in VS Code and Cursor.
 
 Single page, static, no framework. Built with
 [FAST Element](https://fast.design) web components and [Vite](https://vite.dev),

@@ -14,6 +14,7 @@ const meta: Meta<GiNav> = {
     <gi-nav brand="${(x) => x.brand}">
       <a href="#sitlu">Šitlu</a>
       <a href="#mighty">Mighty</a>
+      <a href="#rosetta">Rosetta</a>
       <a href="#contact">Contact</a>
       <gi-button slot="actions" appearance="primary" href="#contact"
         >Contact us</gi-button

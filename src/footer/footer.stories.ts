@@ -13,6 +13,7 @@ const meta: Meta<GiFooter> = {
     <gi-footer company="${(x) => x.company}" email="${(x) => x.email}">
       <a href="#sitlu">Šitlu</a>
       <a href="#mighty">Mighty</a>
+      <a href="#rosetta">Rosetta Code</a>
       <a href="https://github.com/mikeybkats">GitHub</a>
     </gi-footer>
   `),

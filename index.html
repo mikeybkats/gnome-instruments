@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gnome Instruments — Šitlu and the Mighty family</title>
+    <title>Gnome Instruments — Šitlu, Mighty, and Rosetta Code</title>
     <meta
       name="description"
-      content="Gnome Instruments LLC makes Šitlu, a desktop writing workspace for Markdown, and the Mighty family of music tools built on the Mighty Music Core audio engine."
+      content="Gnome Instruments LLC makes Šitlu, a desktop writing workspace for Markdown; the Mighty family of music tools built on the Mighty Music Core audio engine; and Rosetta Code, a guided tour for reviewing git diffs."
     />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -21,20 +21,23 @@
     <gi-nav brand="Gnome Instruments">
       <a href="#sitlu">Šitlu</a>
       <a href="#mighty">Mighty</a>
+      <a href="#rosetta">Rosetta</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
       <gi-button slot="actions" appearance="primary" href="#contact">Contact us</gi-button>
     </gi-nav>
 
     <main>
-      <gi-hero eyebrow="Gnome Instruments LLC" heading="Small tools for writers and musicians.">
+      <gi-hero eyebrow="Gnome Instruments LLC" heading="Small tools for writing, music, and code.">
         <p>
-          We build focused, native software: Šitlu, a desktop workspace for
-          writing in Markdown, and the Mighty family of music apps powered by
-          our own low-latency audio engine.
+          We build focused software: Šitlu, a desktop workspace for writing
+          in Markdown; the Mighty family of music apps powered by our own
+          low-latency audio engine; and Rosetta Code, a guided tour for
+          reading large git diffs.
         </p>
         <gi-button slot="actions" appearance="primary" size="large" href="#sitlu">Explore Šitlu</gi-button>
         <gi-button slot="actions" size="large" href="#mighty">Meet the Mighty family</gi-button>
+        <gi-button slot="actions" size="large" href="#rosetta">See Rosetta Code</gi-button>
       </gi-hero>
 
       <gi-section id="sitlu" eyebrow="Writing software" heading="Šitlu">
@@ -188,24 +191,145 @@
         </div>
       </gi-section>
 
-      <gi-section id="about" eyebrow="About" heading="Who we are">
+      <gi-section id="rosetta" eyebrow="Developer tools" heading="Rosetta Code">
+        <p slot="lede">
+          Review git diffs as a guided tour. Inspired by CodeTour, Rosetta
+          Code reads the commits on a branch and writes a walkthrough that
+          lives in the repo. Open it in VS Code or Cursor and step through
+          the change as cards, diagrams, and links into the real code.
+        </p>
+        <div class="grid grid--two">
+          <gi-card heading="A tour of the change" elevated>
+            <svg slot="icon" class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="3" width="16" height="18" rx="2" />
+              <path d="M8 8h8M8 12h8M8 16h5" />
+            </svg>
+            <p>
+              Use Cursor, Copilot, Claude Code, Codex, or another coding
+              agent to make the tour. Each slide is a short, high-level card
+              that names the problem the diff addresses and points at the
+              code that solves it.
+            </p>
+            <gi-badge slot="badges">VS Code</gi-badge>
+            <gi-badge slot="badges">Cursor</gi-badge>
+            <gi-badge slot="badges" appearance="warm">In development</gi-badge>
+          </gi-card>
+          <gi-card heading="The same fields on every card" elevated>
+            <svg slot="icon" class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 6h16M4 12h10M4 18h13" />
+              <circle cx="18" cy="12" r="2" />
+              <circle cx="20" cy="18" r="2" />
+            </svg>
+            <p>
+              A 50–100 word description, trade-offs, systemic effect, a fit
+              rating against priorities you define, and refs to real files
+              and line ranges. The review stays about the change, with the
+              evidence one click away.
+            </p>
+          </gi-card>
+        </div>
+        <figure class="shot">
+          <img
+            src="/rosetta/intro.png"
+            alt="Rosetta Code introduction card in Cursor, with an overview of what changed and a diagram of session handling"
+            width="1440"
+            height="900"
+          />
+          <figcaption>
+            The introduction card in Cursor: what the branch changes, the
+            priorities it is judged against, and an overview diagram.
+          </figcaption>
+        </figure>
+        <div class="grid">
+          <gi-card heading="Walkthroughs live in the repo">
+            <svg slot="icon" class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z" />
+            </svg>
+            <p>
+              Tours are JSON files under <code>.walkthroughs/</code>, checked
+              in with the branch. A schema, a validator, and generation
+              instructions describe every field so the file stays honest.
+            </p>
+          </gi-card>
+          <gi-card heading="Diagrams of the diff">
+            <svg slot="icon" class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="6" cy="6" r="2.5" />
+              <circle cx="18" cy="6" r="2.5" />
+              <circle cx="12" cy="18" r="2.5" />
+              <path d="M8.2 7.5 10.5 16M15.8 7.5 13.5 16M8.5 6h7" />
+            </svg>
+            <p>
+              File changes appear as a sequence of nodes. Focus a card and
+              the diagram highlights the parts of the system that card is
+              talking about.
+            </p>
+          </gi-card>
+          <gi-card heading="CLI, MCP, and export">
+            <svg slot="icon" class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="M7 10l3 2-3 2M12 14h5" />
+            </svg>
+            <p>
+              The <code>rosetta</code> CLI collects git context, prints the
+              generation prompt, validates a walkthrough, and exports
+              Markdown, Mermaid, or a standalone viewer. Installing the
+              extension also registers the CLI and, in Cursor, an MCP server.
+            </p>
+          </gi-card>
+        </div>
+        <div class="shots">
+          <figure class="shot">
+            <img
+              src="/rosetta/card-dark.png"
+              alt="A Rosetta Code card in the dark theme, with trade-offs, systemic effect, fit ratings, and highlighted diagram nodes"
+              width="1440"
+              height="900"
+            />
+            <figcaption>
+              A card in the dark theme. Trade-offs, systemic effect, and fit
+              against priorities sit beside the code, with the matching
+              nodes lit in the diagram.
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <img
+              src="/rosetta/sequence.png"
+              alt="A Rosetta Code sequence diagram showing a sign-in request moving from the browser through two pods to Redis"
+              width="1440"
+              height="900"
+            />
+            <figcaption>
+              Sequence diagrams show how a change moves through the system,
+              with refs that open the real files.
+            </figcaption>
+          </figure>
+        </div>
+        <p class="cta-row">
+          <gi-button appearance="primary" href="https://github.com/mikeybkats/rosettaCode">View on GitHub</gi-button>
+        </p>
+      </gi-section>
+
+      <gi-section id="about" eyebrow="About" heading="Who we are" tone="tinted">
         <p slot="lede">
           Gnome Instruments LLC is a small independent software company. We
           make tools we use ourselves: a writing workspace that stays out of
-          the way, and music software that keeps time.
+          the way, music software that keeps time, and a code tour that
+          makes a large diff readable.
         </p>
         <div class="grid">
           <gi-card heading="Native, not wrapped">
             <p>
               Šitlu ships as a real desktop app on three platforms. The Mighty
               engine is plain C++ that runs the same on a phone, a laptop, or a
-              microcontroller.
+              microcontroller. Rosetta Code is an editor extension, with the
+              walkthrough stored as files in the repo.
             </p>
           </gi-card>
           <gi-card heading="Your files, your machine">
             <p>
-              Projects are folders. Extensions are sandboxed. Nothing phones
-              home unless you sign in to a service you chose.
+              Projects are folders. Extensions are sandboxed. Walkthroughs
+              are JSON in the repo. Nothing phones home unless you sign in
+              to a service you chose.
             </p>
           </gi-card>
           <gi-card heading="Made with care">
@@ -217,10 +341,10 @@
         </div>
       </gi-section>
 
-      <gi-section id="contact" eyebrow="Contact" heading="Say hello" tone="tinted">
+      <gi-section id="contact" eyebrow="Contact" heading="Say hello">
         <p slot="lede">
-          Questions about Šitlu, the Mighty family, or working with us? Send
-          us a note and we will get back to you.
+          Questions about Šitlu, the Mighty family, Rosetta Code, or working
+          with us? Send us a note and we will get back to you.
         </p>
         <div class="contact">
           <a class="contact-email" href="mailto:info@gnomeinstruments.com">info@gnomeinstruments.com</a>
@@ -232,6 +356,7 @@
     <gi-footer company="Gnome Instruments LLC" email="info@gnomeinstruments.com">
       <a href="#sitlu">Šitlu</a>
       <a href="#mighty">Mighty</a>
+      <a href="#rosetta">Rosetta Code</a>
       <a href="#about">About</a>
       <a href="storybook/">Storybook</a>
     </gi-footer>

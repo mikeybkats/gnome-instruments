@@ -13,13 +13,17 @@ const meta: Meta<GiHero> = {
   render: renderComponent(html<GiHero>`
     <gi-hero eyebrow="${(x) => x.eyebrow}" heading="${(x) => x.heading}">
       <p>
-        Small, focused tools for people who write and people who play.
+        Small, focused tools for people who write, people who play, and
+        people who review code.
       </p>
       <gi-button slot="actions" appearance="primary" size="large" href="#sitlu"
         >Explore Šitlu</gi-button
       >
       <gi-button slot="actions" size="large" href="#mighty"
         >Meet Mighty</gi-button
+      >
+      <gi-button slot="actions" size="large" href="#rosetta"
+        >See Rosetta Code</gi-button
       >
     </gi-hero>
   `),

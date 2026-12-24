@@ -54,6 +54,7 @@ export const styles = css`
     font-size: 0.95rem;
     font-weight: 500;
     text-decoration: none;
+    white-space: nowrap;
     border-radius: var(--gi-radius-sm);
   }
 
@@ -72,7 +73,17 @@ export const styles = css`
     gap: 0.5rem;
   }
 
-  @media (max-width: 640px) {
+  @media (max-width: 900px) {
+    .inner {
+      gap: 0.75rem;
+    }
+
+    ::slotted(a) {
+      padding-inline: 0.55rem;
+    }
+  }
+
+  @media (max-width: 760px) {
     .links {
       display: none;
     }

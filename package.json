@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Marketing site for Gnome Instruments LLC, built with FAST Element web components and Vite.",
+  "description": "Marketing site for Gnome Instruments LLC: Šitlu, the Mighty family, and Rosetta Code.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
