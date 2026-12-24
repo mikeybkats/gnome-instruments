@@ -73,6 +73,12 @@ code {
   gap: 1.25rem;
 }
 
+.shot--phone {
+  width: 100%;
+  max-width: 20rem;
+  justify-self: center;
+}
+
 .shot {
   margin: 0;
   overflow: hidden;
