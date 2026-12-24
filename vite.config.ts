@@ -1,8 +1,8 @@
 import { defineConfig } from "vite";
 
 /**
- * GitHub Pages serves a project site from `/<repo>/`, so the deploy
- * workflow sets BASE_PATH=/gnome-instruments/. Local dev stays at `/`.
+ * The live site is served from the custom domain root, so the deploy
+ * workflow sets BASE_PATH=/. Local dev also stays at `/`.
  */
 export default defineConfig({
   base: process.env.BASE_PATH ?? "/",

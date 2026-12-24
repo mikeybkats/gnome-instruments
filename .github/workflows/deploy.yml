@@ -28,7 +28,8 @@ jobs:
       - name: Build site
         run: npm run build
         env:
-          BASE_PATH: /${{ github.event.repository.name }}/
+          # Custom domain serves the site from /, not /gnome-instruments/.
+          BASE_PATH: /
       - name: Build Storybook
         run: npm run build-storybook
       - uses: actions/configure-pages@v5

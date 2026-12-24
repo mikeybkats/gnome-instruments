@@ -8,8 +8,8 @@ Single page, static, no framework. Built with
 [FAST Element](https://fast.design) web components and [Vite](https://vite.dev),
 with [Storybook](https://storybook.js.org) for component development.
 
-Live: https://mikeybkats.github.io/gnome-instruments/
-Storybook: https://mikeybkats.github.io/gnome-instruments/storybook/
+Live: http://gnomeinstruments.com/
+Storybook: http://gnomeinstruments.com/storybook/
 
 ## Develop
 
@@ -64,7 +64,7 @@ import to `src/main.ts` and an export to `src/index.ts`.
 ## Deploy
 
 Pushing to `main` runs `.github/workflows/deploy.yml`, which type-checks,
-builds the site with `BASE_PATH=/gnome-instruments/`, builds Storybook into
+builds the site with `BASE_PATH=/` for the custom domain, builds Storybook into
 `dist/storybook`, and publishes `dist/` to GitHub Pages. The repository's
 Pages source must be set to **GitHub Actions**.
 
