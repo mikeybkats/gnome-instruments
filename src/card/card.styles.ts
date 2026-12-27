@@ -22,7 +22,7 @@ export const styles = css`
   ::slotted([slot="icon"]) {
     width: 2.25rem;
     height: 2.25rem;
-    color: var(--gi-accent);
+    color: var(--gi-mark);
   }
 
   .heading {

@@ -5,7 +5,16 @@ export const template: ElementViewTemplate<Footer> = html<Footer>`
   <template role="contentinfo">
     <div class="inner">
       <div class="column">
-        <p class="company" part="company">${(x) => x.company}</p>
+        <p class="company" part="company">
+          <img
+            class="mark"
+            src="/gnome-icon.png"
+            alt=""
+            width="32"
+            height="32"
+          />
+          ${(x) => x.company}
+        </p>
         ${when(
           (x) => x.email.trim().length > 0,
           html<Footer>`

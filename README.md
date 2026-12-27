@@ -11,6 +11,10 @@ with [Storybook](https://storybook.js.org) for component development.
 Live: http://gnomeinstruments.com/
 Storybook: http://gnomeinstruments.com/storybook/
 
+Brand colors come from the gnome mark: cream `#f7f3ee`, blush `#fce3f0`,
+gold `#f2b33d`, magenta `#e8459c`, and plum `#4a0f34`. The site defaults
+to the light theme; a switch in the header toggles dark mode.
+
 ## Develop
 
 ```sh

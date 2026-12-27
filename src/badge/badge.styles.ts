@@ -18,7 +18,7 @@ export const styles = css`
 
   :host([appearance="warm"]) {
     background: var(--gi-warm-soft);
-    color: var(--gi-warm);
+    color: var(--gi-warm-fg);
   }
 
   :host([appearance="neutral"]) {

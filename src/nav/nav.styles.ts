@@ -36,10 +36,10 @@ export const styles = css`
   }
 
   .mark {
-    width: 1.5rem;
-    height: 1.5rem;
-    border-radius: 40% 60% 55% 45% / 55% 45% 55% 45%;
-    background: linear-gradient(135deg, var(--gi-accent), var(--gi-warm));
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    image-rendering: pixelated;
   }
 
   .links {
@@ -70,7 +70,46 @@ export const styles = css`
 
   .actions {
     display: flex;
+    align-items: center;
     gap: 0.5rem;
+  }
+
+  .theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.4rem;
+    height: 2.4rem;
+    padding: 0;
+    color: var(--gi-fg);
+    background: var(--gi-bg-elevated);
+    border: 1px solid var(--gi-border);
+    border-radius: 999px;
+    cursor: pointer;
+  }
+
+  .theme-toggle:hover {
+    background: var(--gi-accent-soft);
+  }
+
+  .theme-toggle:focus-visible {
+    outline: var(--gi-focus-ring);
+    outline-offset: var(--gi-focus-offset);
+  }
+
+  .theme-toggle svg {
+    width: 1.15rem;
+    height: 1.15rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .theme-toggle svg path:only-child {
+    fill: currentColor;
+    stroke: none;
   }
 
   @media (max-width: 900px) {

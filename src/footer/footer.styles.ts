@@ -19,11 +19,21 @@ export const styles = css`
   }
 
   .company {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
     margin: 0;
     font-family: var(--gi-font-display);
     font-size: 1.15rem;
     font-weight: 600;
     color: var(--gi-fg);
+  }
+
+  .mark {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    image-rendering: pixelated;
   }
 
   .email {

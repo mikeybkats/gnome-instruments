@@ -4,7 +4,7 @@ export const styles = css`
   :host {
     position: relative;
     display: block;
-    overflow: hidden;
+    overflow: visible;
     padding: clamp(4rem, 12vw, 8rem) 1.25rem clamp(3rem, 8vw, 6rem);
     font-family: var(--gi-font-ui);
     color: var(--gi-fg);
@@ -55,19 +55,27 @@ export const styles = css`
     margin-top: 2rem;
   }
 
+  .glow-layer {
+    position: absolute;
+    inset: 0 0 -18rem;
+    z-index: 0;
+    overflow: visible;
+    pointer-events: none;
+  }
+
   .glow {
     position: absolute;
-    inset: auto -10% -40% auto;
-    width: 60vw;
-    max-width: 48rem;
+    right: 0;
+    bottom: 0;
+    width: min(46rem, 78vw);
+    transform: translateX(12.5%);
     aspect-ratio: 1;
     border-radius: 50%;
     background: radial-gradient(
       circle,
-      color-mix(in srgb, var(--gi-accent) 28%, transparent) 0%,
-      color-mix(in srgb, var(--gi-warm) 14%, transparent) 40%,
+      color-mix(in srgb, var(--gi-magenta) 32%, transparent) 0%,
+      color-mix(in srgb, var(--gi-gold) 18%, transparent) 42%,
       transparent 70%
     );
-    pointer-events: none;
   }
 `;

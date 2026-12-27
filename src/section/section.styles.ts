@@ -2,6 +2,7 @@ import { css } from "@microsoft/fast-element";
 
 export const styles = css`
   :host {
+    position: relative;
     display: block;
     padding: var(--gi-section-gap) 1.25rem;
     font-family: var(--gi-font-ui);
@@ -10,7 +11,7 @@ export const styles = css`
   }
 
   :host([tone="tinted"]) {
-    background: color-mix(in srgb, var(--gi-accent-soft) 45%, var(--gi-bg));
+    background: color-mix(in srgb, var(--gi-accent-soft) 70%, var(--gi-bg));
   }
 
   .inner {

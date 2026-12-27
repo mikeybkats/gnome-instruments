@@ -2,6 +2,7 @@
    *.styles.ts; this file only handles the document itself. */
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {

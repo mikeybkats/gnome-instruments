@@ -1,5 +1,8 @@
 import "./tokens.css";
 import "./site.css";
+import { initTheme } from "./theme.js";
+
+initTheme();
 
 // Register every custom element used by index.html.
 import "./badge/define.js";
